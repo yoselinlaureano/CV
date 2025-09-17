@@ -1,0 +1,203 @@
+/* ===== GENERALES ===== */ 
+body {
+font-family: Georgia, 'Times New Roman', Times, serif, sans-serif;
+margin: 0;
+padding: 0;
+background-color: #cacaca;
+display: flex;
+justify-content: center;
+align-items: center;
+min-height: 100vh;
+}
+
+.resume-container {
+ display: flex;
+flex-direction: column;
+width: 800px;
+background-color: #fff;
+box-shadow: 0 4px 15px rgba(150, 14, 14, 0.1);
+overflow: hidden;
+}
+
+/* ===== ENCABEZADO ===== */ 
+.header {
+display: flex;
+background-color: #333232;
+color: #fff;
+align-items: center;
+position: relative;
+height: 220px; /* Altura fija restaurada */
+}
+.name-title {
+position: absolute;
+top: 30%;
+transform: translateY(-30%);
+left: 30px;
+}
+.profile-text{
+  font-size: 13px; 
+  font-family: Georgia, Helvetica, sans-serif;
+  color: #d9d9d9;
+  text-align: justify;
+  padding-right: 30px;
+  
+}
+
+.profile-photo-container {
+width: 160px;
+height: 85%;
+position: absolute;
+top: 40px;
+right: 90px;
+background-color: transparent; 
+border: 2px solid rgb(109, 107, 107); /* El borde blanco marco */
+padding: 15px; /* marco entre la foto y el borde */
+overflow: hidden;
+box-sizing: content-box;
+}
+
+.profile-photo {
+width: 100%;
+height: 100%;
+object-fit: cover;
+filter: grayscale(100%);
+}
+
+/* ===== COLUMNAS ===== */
+.content-columns {
+  display: flex;
+}
+.left-column {
+width: 50%;
+background-color: #f6f6f6;
+padding: 30px 100px;
+color: #a5c212;
+position: relative;
+}
+.right-column {
+width: 70%;
+ background-color: #000000;
+padding: 10px 30px;
+color: #fff;
+}
+
+/* ===== SubTÍTULOS ===== */
+.section-title {
+font-size: 1.0em;
+font-weight: bold;
+color: #555;
+margin: 40px;
+margin-bottom: 20px;
+text-transform: uppercase;
+letter-spacing: 1px;
+}
+p {
+  font-size: 13px;
+  line-height: 1.2;
+}
+
+/* ===== EXPERIENCIA ===== */
+.experience-list {
+position: relative;
+padding-left: 10px;
+}
+.experience-list::before {
+content: '';
+position: absolute;
+left: 4px;
+top: 0;
+height: 100%;
+width: 2px;
+background-color: #a0a0a0;
+}
+.experience-item {
+margin-bottom: 25px;
+position: relative;
+}
+.timeline-dot {
+width: 8px;
+height: 8px;
+background-color: #a0a0a0;
+border-radius: 50%;
+position: absolute;
+left: -20px;
+top: 4px;
+}
+.company-date {
+font-weight: bold;
+color: #333;
+}
+.dates {
+ color: #666;
+}
+.job-position {
+ font-style: italic;
+ color: #666;
+}
+.description {
+ font-size: 0.9em;
+ line-height: 1.5;
+}
+
+/* ===== EDUCACIÓN ===== */
+.education-item {
+ margin-bottom: 20px;
+ display: flex;
+ flex-wrap: wrap;
+}
+.education-year {
+ font-weight: bold;
+ color: #333;
+ width: 60px;
+}
+.university-name {
+   font-style: italic;
+ color: #666;
+}
+.degree {
+ font-weight: bold;
+  color: #333;
+ width: 100%;
+}
+
+/* ===== HABILIDAD ===== */
+.skills-list {
+ list-style: disc;
+ padding-left: 20px;
+}
+.skills-list li {
+ font-size: 11px;
+ margin-bottom: 8px;
+}
+
+/* ===== IDIOMAS ===== */
+.language-item {
+ display: flex;
+ align-items: center;
+ margin-bottom: 15px;
+}
+.language-item span:first-child {
+ width: 80px;
+ color: #ccc;
+}
+.level-bar {
+  width: 100px;
+ height: 6px;
+ background-color: #666666;
+ border-radius: 3px;
+ overflow: hidden;
+ margin-left: 10px;
+}
+.level-bar span {
+ display: block;
+ height: 100%;
+ background-color: #ecf6d6;
+}
+
+/* ===== CONTACTO ===== */
+.contact-item {
+ display: flex;
+ align-items: center;
+ margin-bottom: 15px;
+ color: #e0d6d6;
+}
